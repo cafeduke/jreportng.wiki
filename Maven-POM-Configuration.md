@@ -11,7 +11,8 @@
 
 See [Maven Central - JReportNG](https://search.maven.org/#search%7Cgav%7C1%7Cg%3A%22com.github.cafeduke%22%20AND%20a%3A%22jreportng%22) for details.
 
-# Configuring maven-surefire-plugin
+# Configuring maven plugin
+## Configuring maven-surefile-plugin
     <plugin>
        <groupId>org.apache.maven.plugins</groupId>
        <artifactId>maven-surefire-plugin</artifactId>
@@ -43,7 +44,7 @@ See [Maven Central - JReportNG](https://search.maven.org/#search%7Cgav%7C1%7Cg%3
        </configuration>
     </plugin>
 
-# Configuring maven-failsafe-plugin
+## Configuring maven-failsafe-plugin
     <plugin>
        <groupId>org.apache.maven.plugins</groupId>
        <artifactId>maven-failsafe-plugin</artifactId>
