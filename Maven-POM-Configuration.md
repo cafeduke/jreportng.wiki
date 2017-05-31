@@ -4,7 +4,7 @@
          <dependency>
             <groupId>com.github.cafeduke</groupId>
             <artifactId>jreportng</artifactId>
-            <version>1.2-SNAPSHOT</version>
+            <version>1.2</version>
             <scope>compile</scope>
          </dependency>
       </dependencies>
