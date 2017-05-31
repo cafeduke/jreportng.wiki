@@ -102,7 +102,7 @@ Copy the properties under `<properties>...</properties>` block into your `pom.xm
 | Parameter         | Mandatory     | Default Value    | Details |
 | ----------------- | ------------- | ---------------- | ------- |
 |jreport.home       | Well, No      | target/jreportng |The value should be the same as reportsDirectory configuration parameter of the plugin. This enables ReportNG logs and JReportNG logs to reside under the same directory. Otherwise the links shall be broken. |
-|jreport.org.prefix | No            | package-root     | The organization prefix that can be removed from being repeated in the HTML logs. For example, for all tests under `com.maga.**/java` package `com.maga` shall be the org prefix. |
+|jreport.org.prefix | No            | package-root     | The organization prefix that can be removed from being repeated in the HTML logs. For example, for all tests under `com.maga.**/*.java` structure, `com.maga` shall be the org prefix. |
 |jreport.log.dateformat | No        | EEE, dd-MMM-yyyy HH:mm:ss.SSS z | A [SimpleDateFormat](https://docs.oracle.com/javase/8/docs/api/java/text/SimpleDateFormat.html) |
 |jreport.loglevel       | No        | FINE | The default [log level](https://docs.oracle.com/javase/8/docs/api/java/util/logging/Level.html) of test logs. |  
  
