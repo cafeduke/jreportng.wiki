@@ -46,7 +46,7 @@ Replace `path/to/my/testng/Suite.xml` with path to [TestNG suite](http://testng.
           </properties>
 
           <suiteXmlFiles>
-             <suiteXmlFile>src/test/resources/jreportng/Suite.xml</suiteXmlFile>
+             <suiteXmlFile>path/to/my/testng/Suite.xml</suiteXmlFile>
           </suiteXmlFiles>
 
        </configuration>
