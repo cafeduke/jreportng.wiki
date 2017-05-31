@@ -18,10 +18,9 @@ A quick start guide to setup ReportNG in your Maven project.
     </dependencies>
 
 # Configure maven-surefire-plugin
-- Replace `com.mydomain` with your domain
-- Replace `path/to/my/testng/Suite.xml` with path to [TestNG suite](http://testng.org/doc/documentation-main.html#testng-xml). Path is relative to your project home.
+Replace `com.mydomain` with your domain.  
+Replace `path/to/my/testng/Suite.xml` with path to [TestNG suite](http://testng.org/doc/documentation-main.html#testng-xml). Path is relative to your project home.  
 
-    
     <plugin>
        <groupId>org.apache.maven.plugins</groupId>
        <artifactId>maven-surefire-plugin</artifactId>
@@ -47,12 +46,11 @@ A quick start guide to setup ReportNG in your Maven project.
           </properties>
 
           <suiteXmlFiles>
-             <suiteXmlFile>path/to/my/testng/Suite.xml</suiteXmlFile>
+             <suiteXmlFile>src/test/resources/jreportng/Suite.xml</suiteXmlFile>
           </suiteXmlFiles>
 
        </configuration>
     </plugin>
-
 
 # Add a test case
     import org.testng.annotations.*;
