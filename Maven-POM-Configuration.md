@@ -99,6 +99,13 @@ Copy the properties under `<properties>...</properties>` block into your `pom.xm
 | listener|com.github.cafeduke.jreportng.TestListener, org.uncommons.reportng.HTMLReporter, org.uncommons.reportng.JUnitXMLReporter|Configure [JReportNG](https://github.com/cafeduke/jreportng/wiki) and [ReportNG](http://reportng.uncommons.org/) listeners.|
 
 ## System Properties
+
+### Version 1.2
+| Parameter         | Mandatory     | Default Value    | Details |
+| ----------------- | ------------- | ---------------- | ------- |
+|jreport.title      | No            | Test Report      | Title of the report. |
+
+### Version 1.1
 | Parameter         | Mandatory     | Default Value    | Details |
 | ----------------- | ------------- | ---------------- | ------- |
 |jreport.home       | Well, No      | target/jreportng |The value should be the same as reportsDirectory configuration parameter of the plugin. This enables ReportNG logs and JReportNG logs to reside under the same directory. Otherwise the links shall be broken. |
